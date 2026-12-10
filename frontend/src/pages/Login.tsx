@@ -33,7 +33,8 @@ export default function Login() {
           <Logo tamanho={36} />
           GIRON
         </h1>
-        <p className="mt-2 text-suave">Entre na sua conta</p>
+        <h2 className="mt-5 text-xl font-bold text-balance">Saiba quem cobrar hoje</h2>
+        <p className="mt-1.5 text-sm text-suave">Empréstimos, parcelas e cobrança no WhatsApp num lugar só</p>
 
         <label className={`mt-6 ${rotulo}`} htmlFor="email">E-mail</label>
         <input
