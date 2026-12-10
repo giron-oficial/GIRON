@@ -90,7 +90,7 @@ function Recursos({ r }: { r: ResumoBarra }) {
       <Link
         to={{ pathname: '/configuracoes', search: '?s=plano' }}
         title={`${rotulo}: ${ligado ? 'ligado' : 'desligado'}`}
-        className="vidro-menu flex h-10 flex-1 items-center justify-center gap-2 rounded-xl text-xs font-semibold"
+        className="vidro-menu flex h-10 flex-1 items-center justify-center gap-2 rounded-xl text-xs font-semibold lg:flex-none lg:justify-start lg:gap-2.5 lg:px-3"
       >
         {nome === 'telegram' ? (
           <LogoTelegram ligado={ligado} />
@@ -98,12 +98,12 @@ function Recursos({ r }: { r: ResumoBarra }) {
           <Icone nome={nome} tamanho={16} className={ligado ? cor.texto : 'text-suave'} />
         )}
         <span className={ligado ? '' : 'text-suave'}>{rotulo}</span>
-        <span className={`size-2 rounded-full ${ligado ? cor.bolinha : 'bg-suave/50'}`} />
+        <span className={`lg:ml-auto size-2 rounded-full ${ligado ? cor.bolinha : 'bg-suave/50'}`} />
       </Link>
     )
   }
   return (
-    <div className="flex gap-2">
+    <div className="flex gap-2 lg:flex-col lg:gap-1.5">
       {item('telegram', 'Telegram', r.robo)}
       {item('whatsapp', 'WhatsApp', r.whatsapp)}
     </div>
@@ -159,8 +159,8 @@ export default function Moldura({ children }: { children: ReactNode }) {
           <div className="vidro-menu flex items-center gap-3 rounded-2xl p-3">
             <Marca r={resumo} className="size-10 rounded-xl text-sm" fundo="bg-borda" />
             <div className="flex min-w-0 flex-col">
-              <span className="truncate text-sm font-bold">{resumo.nome}</span>
-              <span className="flex items-center gap-1 truncate text-[11px] text-suave">
+              <span className="line-clamp-2 text-sm leading-tight font-bold">{resumo.nome}</span>
+              <span className="mt-0.5 flex items-center gap-1 truncate text-[11px] text-suave">
                 <Icone nome="globo" tamanho={12} />
                 {resumo.subdominio}.gironga.com.br
               </span>
@@ -192,7 +192,7 @@ export default function Moldura({ children }: { children: ReactNode }) {
           ))}
         </nav>
 
-        <div className="mt-auto flex flex-col gap-2.5">
+        <div className="base-menu mt-auto flex flex-col gap-2">
           <Link to="/clientes/novo" className="verde flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl text-sm font-extrabold">
             <Icone nome="mais" tamanho={18} />
             Novo cliente

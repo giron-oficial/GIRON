@@ -196,3 +196,6 @@
   backdrop-filter: blur(14px);
 }
 
+
+.base-menu .vidro-menu { background: rgb(7 16 31 / 0.88); }
+.base-menu .text-suave { color: #B7C7E2; }
